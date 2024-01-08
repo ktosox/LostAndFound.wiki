@@ -1,11 +1,15 @@
 # Types of cards
 
-## Hand cards - cards held in the player's hand.
+## Hand cards
+Cards held in the player's hand.
 Can be dragged onto other in game objects to interact with them.
 Represent concepts inside the player's mind, like an important memory, a sense of dread or details of a ritual.
 
-## Deck cards - cards drawn from the deck.
-Starting point for an event window 
+## Deck cards
+Cards drawn from the deck.
+Starting point for event windows.
 Represent chapters in the player's journey through dream land.
 
-## Board cards - cards that sit on the game board.
+## Board cards
+Cards that sit on the game board.
+Can be interacted with by the player. Can accept certain hand cards 
