@@ -10,11 +10,11 @@ Represent chapters in the player's journey through dream land.
 
 ## Board cards
 Cards that sit on the game board.
-Can be interacted with by the player by:
+Can be interacted by:
 - Consuming card (s)
 - Making card (s)
 
-Can be activate at:
+Can be activated at:
 - End of turn
 - Turn after activation
 - After X turns
