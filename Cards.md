@@ -1,5 +1,3 @@
-# Types of cards
-
 ## Hand cards
 Cards held in the player's hand.
 Can be dragged onto other in game objects to interact with them.
