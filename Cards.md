@@ -20,3 +20,5 @@ Can be activated at:
 - End of turn
 - Turn after activation
 - After X turns
+
+# Card interactions
