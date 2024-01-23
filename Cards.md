@@ -22,3 +22,19 @@ Can be activated at:
 - After X turns
 
 # Card interactions
+
+## Triggers
+
+* Turn ends
+* Hand card created
+* Hand card used
+
+## Player interactions
+
+* Deck card is drawn
+* Board card is interacted with
+* Hand card is used in Board card
+* Hand card is created by Board card
+* Event is interacted with
+* Hand card is used in event
+* Hand card is created by event
